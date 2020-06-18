@@ -1,1 +1,1 @@
-UML Diagrams for Hospital Management System
+# UML Diagrams for Hospital Management System
